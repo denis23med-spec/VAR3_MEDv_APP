@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d36f928-95ef-4154-bddc-72da8fba0b6c">
+  <producedTypes>
+    <selectionType typeId="c0521bbd-4c69-46a0-b4e7-2c6dec9a262a" valueTypeId="c5753aa9-fe19-4af5-a12e-a12e08e99ffd"/>
+    <listType typeId="0430d9d8-7d3b-4ecf-ab96-5ae15a4117c5" valueTypeId="5558c493-c435-40d4-98a0-341be23e2890"/>
+    <managerType typeId="accf6486-ec6e-4634-a976-542f1d569ae5" valueTypeId="78d05f3f-c7da-4410-9322-9d38b9108e4b"/>
+    <recordSetType typeId="50fe15ed-4682-4821-90af-b8f247375686" valueTypeId="165b891f-74ad-4a19-8039-28c74c2014d3"/>
+    <recordKeyType typeId="b094dab0-552b-4ce1-8ab1-8dc903d69af8" valueTypeId="c240543e-ecd8-473b-b916-5f17877c5b3f"/>
+    <recordType typeId="763a2eea-5df6-4ec3-b3cb-093b5d9bcb80" valueTypeId="61463946-4231-4568-a8e3-b24f7796302d"/>
+  </producedTypes>
+  <name>СтоимостныеПоказатели</name>
+  <synonym>
+    <key>ru</key>
+    <value>Стоимостные показатели</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="4f612e71-08cd-49b3-b4a9-966d187ef457">
+    <name>СебестоимостьПродукции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Себестоимость продукции</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="8eec88ad-d63f-4d4e-b7e3-8f5788211900">
+    <name>ОбщаяСтоимостьПроизведеннойПродукции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Общая стоимость произведенной продукции</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="3c784954-980c-4b3d-969e-f663e9c6f7f0">
+    <name>Продукция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукция</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ГотоваяПродукция</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="1ce79ef1-3a96-4991-ae8e-c4fc3323ec85">
+    <name>ЭтапПроизводства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Этап производства</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ЭтапПроизводства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

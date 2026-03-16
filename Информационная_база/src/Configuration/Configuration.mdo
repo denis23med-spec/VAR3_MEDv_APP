@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="581f4c67-089a-484f-9b44-7b6a4249c3a6">
+  <name>Конфигурация</name>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="08e952b6-49c8-47b2-ab59-1aef6a3364d7"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="9b707e7e-0b1e-42ef-95da-d34e5d82da5a"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="f29bdea1-db10-4122-b3ba-f085f05a7b7b"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="1e26199a-fd76-4577-b05e-989c202fbc4a"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="412fd929-634c-4811-80a2-9eefd1f27411"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="61b0282d-69ad-4c09-9867-323e643e0c00"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="b966fe2a-4fb0-4ac7-9b51-c53b041af81a"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="7d6b2a76-3124-4877-b621-f51a510f7ba8">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <catalogs>Catalog.Материалы</catalogs>
+  <catalogs>Catalog.ГотоваяПродукция</catalogs>
+  <catalogs>Catalog.ЭтапПроизводства</catalogs>
+  <documents>Document.РасходМатериалов</documents>
+  <documents>Document.Производство</documents>
+  <reports>Report.АнализИспользованияМатериалов</reports>
+  <accumulationRegisters>AccumulationRegister.ОстаткиМатериалов</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.СтоимостныеПоказатели</accumulationRegisters>
+  <externalDataSources>ExternalDataSource.ВнешнийИсточникДанных</externalDataSources>
+</mdclass:Configuration>

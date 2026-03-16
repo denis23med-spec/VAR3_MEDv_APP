@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3ea32c56-1401-4c08-8337-7d68c32df367">
+  <producedTypes>
+    <objectType typeId="201619dc-3454-4780-a56b-54cb0293506d" valueTypeId="afc23583-f9af-41b9-a1a4-26304ef06fc7"/>
+    <refType typeId="23648f21-8335-41f5-abc3-35ec573efc37" valueTypeId="c8fa156d-6a30-4a84-b2c7-1c7bb0a797d2"/>
+    <selectionType typeId="fa3afd87-3f92-400f-ad82-bf3c466cfb26" valueTypeId="1548a267-14a8-43cc-beab-13ebf65654a6"/>
+    <listType typeId="e791346e-f4d5-4215-81d5-5270b0f46aeb" valueTypeId="cebaa213-2c32-4d61-906f-8fe32cd1ab36"/>
+    <managerType typeId="93067f21-6809-435b-96ac-6ca615454cc4" valueTypeId="0285fc23-ab9f-484a-91f6-0758e737a6e2"/>
+  </producedTypes>
+  <name>ЭтапПроизводства</name>
+  <synonym>
+    <key>ru</key>
+    <value>Этап производства</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ЭтапПроизводства.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ЭтапПроизводства.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="8f872eda-9f30-476e-bae1-7d9789b2c15d">
+    <name>Последовательность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Последовательность</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7e30f770-1992-488f-a693-625cb9bbb82d">
+    <name>Трудоемкость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Трудоемкость</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

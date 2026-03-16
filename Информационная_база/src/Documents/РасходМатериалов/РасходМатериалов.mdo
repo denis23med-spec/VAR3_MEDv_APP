@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d334067-25c1-4a57-a909-1c3c88af7623">
+  <producedTypes>
+    <objectType typeId="023d4576-503d-47b7-aa9a-bfc974bc58cd" valueTypeId="5165306f-e62a-4616-88b6-e61c314f4d02"/>
+    <refType typeId="1c67de8a-a076-43fb-8069-6704c40ed587" valueTypeId="9fa05b44-6dc5-48c5-b127-fa4ca7d0338e"/>
+    <selectionType typeId="3f167b99-e742-422f-9b90-92f37584ad8d" valueTypeId="1f251519-25a3-41ab-a750-53fca2f5b2a4"/>
+    <listType typeId="b65f1d0d-0d08-4974-b430-34ae3647f89f" valueTypeId="84552664-34b1-4ac8-af27-f51bb119e6bf"/>
+    <managerType typeId="24fae5b5-7543-4394-b88e-74cff48c29ff" valueTypeId="4abb255b-47c9-4407-abec-9fdf028ffec7"/>
+  </producedTypes>
+  <name>РасходМатериалов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расход материалов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РасходМатериалов.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="b543f482-375f-4536-b07d-3167eda65069">
+    <name>Производство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производство</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="6119ac5a-d2f0-4517-892e-59a4e2eb2283">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Материалы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="072445cb-8f15-4ba9-8fcf-993fbf024b6e">
+    <name>КоличествоМатериала</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество материала</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalDataSource xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="572a829f-a616-422f-b53e-95d1e0d624e2">
+  <producedTypes>
+    <managerType typeId="4b597498-0a05-4077-8a65-9fdb6fb9d64d" valueTypeId="fec7c551-54ef-4ded-bb7d-f0a6b030a294"/>
+    <tablesManagerType typeId="fc99514f-af7e-4b77-8b44-dd9701a9ac14" valueTypeId="7a3a81c1-cadd-455c-a987-4c9a12a8dd95"/>
+    <cubesManagerType typeId="9e5554aa-6806-4325-9bd1-16f497c96773" valueTypeId="d072a793-64ca-43cb-b54f-6bb44fdce031"/>
+  </producedTypes>
+  <name>ВнешнийИсточникДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Внешний источник данных</value>
+  </synonym>
+</mdclass:ExternalDataSource>
