@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduNovel — Генератор образовательных новелл</title>
+  <link rel="stylesheet" href="/static/css/main.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">📚</span>
+          <span class="logo-text">EduNovel</span>
+        </div>
+        <p class="header-sub">Превращаем лекции в интерактивные истории</p>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- UPLOAD FORM -->
+      <section class="card upload-card" id="upload-section">
+        <h2 class="card-title">Создать новеллу</h2>
+        <p class="card-desc">Загрузите лекцию и изображения персонажей — система создаст
+          полноценную интерактивную историю для изучения материала.</p>
+
+        <form id="gen-form" enctype="multipart/form-data">
+
+          <!-- Lecture -->
+          <div class="field-group">
+            <label class="field-label">Файл лекции <span class="required">*</span></label>
+            <div class="drop-zone" id="lecture-drop">
+              <input type="file" id="lecture-input" name="lecture"
+                accept=".pdf,.docx,.doc,.txt,.md,.pptx,.ppt" required hidden>
+              <div class="drop-content" onclick="document.getElementById('lecture-input').click()">
+                <span class="drop-icon">📄</span>
+                <span class="drop-text">Перетащите файл или нажмите для выбора</span>
+                <span class="drop-hint">PDF, DOCX, PPTX, TXT — до 50 МБ</span>
+              </div>
+              <div class="drop-selected" id="lecture-name" hidden></div>
+            </div>
+          </div>
+
+          <!-- Characters -->
+          <div class="field-group">
+            <label class="field-label">Персонажи</label>
+            <div class="chars-grid">
+
+              <div class="char-card">
+                <div class="char-avatar-zone" id="char1-drop">
+                  <input type="file" id="char1-input" name="char1_image"
+                    accept="image/*" hidden>
+                  <div class="char-avatar-placeholder"
+                    onclick="document.getElementById('char1-input').click()">
+                    <span>👤</span>
+                    <span>Персонаж 1</span>
+                  </div>
+                  <img id="char1-preview" class="char-preview" hidden>
+                </div>
+                <input type="text" name="char1_name" class="char-name-input"
+                  placeholder="Имя (напр. Профессор Иванов)" value="Профессор Иванов">
+              </div>
+
+              <div class="char-card">
+                <div class="char-avatar-zone" id="char2-drop">
+                  <input type="file" id="char2-input" name="char2_image"
+                    accept="image/*" hidden>
+                  <div class="char-avatar-placeholder"
+                    onclick="document.getElementById('char2-input').click()">
+                    <span>👤</span>
+                    <span>Персонаж 2</span>
+                  </div>
+                  <img id="char2-preview" class="char-preview" hidden>
+                </div>
+                <input type="text" name="char2_name" class="char-name-input"
+                  placeholder="Имя (напр. Алёна)" value="Алёна">
+              </div>
+
+            </div>
+            <p class="field-hint">Изображения персонажей используются как основа для генерации
+              спрайтов через Stable Diffusion. Если не загружены — будут созданы автоматически.</p>
+          </div>
+
+          <button type="submit" class="btn-primary" id="generate-btn">
+            <span class="btn-icon">✨</span> Создать новеллу
+          </button>
+        </form>
+      </section>
+
+      <!-- PROGRESS -->
+      <section class="card progress-card" id="progress-section" hidden>
+        <h2 class="card-title">Генерация...</h2>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar" id="progress-bar" style="width:0%"></div>
+        </div>
+        <p class="progress-msg" id="progress-msg">Инициализация...</p>
+        <div class="progress-steps">
+          <div class="step" id="step-parsing">📄 Разбор лекции</div>
+          <div class="step" id="step-extracting">🧠 Извлечение знаний</div>
+          <div class="step" id="step-story">✍️ Генерация сюжета</div>
+          <div class="step" id="step-images">🎨 Создание изображений</div>
+          <div class="step" id="step-done">✅ Готово</div>
+        </div>
+      </section>
+
+      <!-- LIBRARY -->
+      <section class="card library-card" id="library-section">
+        <h2 class="card-title">Мои новеллы</h2>
+        {% if novels %}
+          <div class="novels-grid" id="novels-grid">
+            {% for novel in novels %}
+            <a class="novel-card" href="/play/{{ novel.novel_id }}">
+              <div class="novel-card-icon">📖</div>
+              <div class="novel-card-body">
+                <div class="novel-card-title">{{ novel.title }}</div>
+                <div class="novel-card-subject">{{ novel.subject }}</div>
+                <div class="novel-card-date">{{ novel.created_at[:10] }}</div>
+              </div>
+              <div class="novel-card-arrow">→</div>
+            </a>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="empty-library" id="empty-library">Новелл пока нет. Создайте первую!</p>
+        {% endif %}
+      </section>
+
+    </main>
+  </div>
+
+  <script src="/static/js/upload.js"></script>
+</body>
+</html>
