@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} — EduNovel</title>
+  <link rel="stylesheet" href="/static/css/player.css">
+</head>
+<body>
+  <div id="novel-player">
+
+    <!-- LOADING SCREEN -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-content">
+        <div class="loading-spinner"></div>
+        <p>Загрузка новеллы...</p>
+      </div>
+    </div>
+
+    <!-- TITLE SCREEN -->
+    <div id="title-screen" class="screen title-screen" hidden>
+      <div class="title-overlay"></div>
+      <div class="title-content">
+        <h1 class="novel-title" id="novel-title"></h1>
+        <p class="novel-desc" id="novel-desc"></p>
+        <div class="title-meta" id="title-meta"></div>
+        <button class="btn-start" onclick="startNovel()">▶ Начать изучение</button>
+        <a href="/" class="btn-back-home">← На главную</a>
+      </div>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="game-screen" class="screen game-screen" hidden>
+
+      <!-- Background -->
+      <div class="bg-layer" id="bg-layer">
+        <img class="bg-img" id="bg-img" src="" alt="">
+        <div class="bg-overlay"></div>
+      </div>
+
+      <!-- Characters -->
+      <div class="char-layer" id="char-layer">
+        <img class="char-sprite char-left" id="char-left" src="" alt="" hidden>
+        <img class="char-sprite char-right" id="char-right" src="" alt="" hidden>
+      </div>
+
+      <!-- Dialogue box -->
+      <div class="dialogue-box" id="dialogue-box">
+        <div class="speaker-name" id="speaker-name"></div>
+        <div class="dialogue-text" id="dialogue-text"></div>
+        <div class="click-hint" id="click-hint">Нажмите для продолжения ▼</div>
+      </div>
+
+      <!-- Choice panel -->
+      <div class="choice-panel" id="choice-panel" hidden>
+        <div class="choice-question" id="choice-question"></div>
+        <div class="choice-options" id="choice-options"></div>
+      </div>
+
+      <!-- Feedback overlay -->
+      <div class="feedback-overlay" id="feedback-overlay" hidden>
+        <div class="feedback-box" id="feedback-box">
+          <div class="feedback-icon" id="feedback-icon"></div>
+          <div class="feedback-text" id="feedback-text"></div>
+          <button class="btn-continue" onclick="dismissFeedback()">Продолжить</button>
+        </div>
+      </div>
+
+      <!-- HUD -->
+      <div class="hud">
+        <div class="hud-left">
+          <a href="/" class="hud-btn" title="На главную">🏠</a>
+          <button class="hud-btn" onclick="toggleKnowledge()" title="База знаний">📚</button>
+        </div>
+        <div class="hud-center">
+          <div class="score-display">
+            <span id="score-display">0 / 0</span>
+          </div>
+        </div>
+        <div class="hud-right">
+          <button class="hud-btn" onclick="saveProgress()" title="Сохранить">💾</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- END SCREEN -->
+    <div id="end-screen" class="screen end-screen" hidden>
+      <div class="end-overlay"></div>
+      <div class="end-content">
+        <div class="end-icon" id="end-icon">🎓</div>
+        <h2 id="end-title">Новелла завершена!</h2>
+        <p id="end-desc"></p>
+        <div class="end-score" id="end-score"></div>
+        <div class="end-knowledge" id="end-knowledge"></div>
+        <div class="end-actions">
+          <button onclick="restartNovel()" class="btn-restart">↺ Пройти снова</button>
+          <a href="/" class="btn-home">🏠 На главную</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- KNOWLEDGE PANEL -->
+    <div id="knowledge-panel" class="knowledge-panel" hidden>
+      <div class="knowledge-header">
+        <h3>База знаний</h3>
+        <button onclick="toggleKnowledge()" class="knowledge-close">✕</button>
+      </div>
+      <div class="knowledge-body" id="knowledge-body"></div>
+    </div>
+
+  </div>
+
+  <script>
+    window.NOVEL_ID = "{{ novel_id }}";
+  </script>
+  <script src="/static/js/player.js"></script>
+</body>
+</html>
